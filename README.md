@@ -2,7 +2,7 @@
 
 > **PayPal AI Hackathon 2026 ("Build What's Next with PayPal and AI") Submission**  
 > **Live Cloud Deployment:** **[https://intentlock-unys.onrender.com/](https://intentlock-unys.onrender.com/)**  
-> **License:** [MIT](file:///d:/Projects/IntentLock/LICENSE) | **Merchant Scope:** Single Verified Merchant (`Acme Workspace Supplies`, `USD` only, 15 Synthetic SKUs) | **Payment Rail:** PayPal Sandbox Orders v2 REST API + PayPal Agent Toolkit MCP (`@paypal/agent-toolkit`) + PayPal JS SDK
+> **License:** [MIT](./LICENSE) | **Merchant Scope:** Single Verified Merchant (`Acme Workspace Supplies`, `USD` only, 15 Synthetic SKUs) | **Payment Rail:** PayPal Sandbox Orders v2 REST API + PayPal Agent Toolkit MCP (`@paypal/agent-toolkit`) + PayPal JS SDK
 
 ---
 
